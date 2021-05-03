@@ -6,7 +6,6 @@
 ### 서버
 ```json
 
-{
   "game_list" : [
     {
       "home" : "captin",
@@ -27,7 +26,7 @@
       "game_id" : 2
     }
   ]
-}
+
 ```
 
 ## 팀 선택
@@ -43,7 +42,6 @@ body: {
 
 ### 서버
 ```json
-{
     "team_info": [
      {
         "teamName": "Twins",
@@ -69,7 +67,6 @@ body: {
         ]
       }
     ]
-}
 ```
 
 ## 게임 진행
@@ -122,11 +119,7 @@ body:  {
     ScorePerRound: [1,1,0,1,1,2,1,0,0,0,0,0];
   },
 ]
-
-
-
 ```
-
 
 ## 선수 명단 팝업(실시간) 
  - GET -> 선수 리스트 전달
@@ -135,7 +128,6 @@ body:  {
 > ✔ GET: /player-list/{game_id}
 
 ### 서버
-
 
 ```json=
 
