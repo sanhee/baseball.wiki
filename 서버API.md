@@ -33,7 +33,7 @@
 ## 팀 선택
 
 ### 클라이언트
-> ✔ POST : /selectTeam  
+> ✔ POST : /select-team  
 
 ``` 
 body: { 
@@ -75,7 +75,7 @@ body: {
 ### 클라이언트
 #### - 타자가 끝날 때마다 게임 정보를 POST해서 데이터베이스 갱신
 
-> ✔ POST : /updatePlayer
+> ✔ POST : /update-player
 
 ```json
 body:  {
@@ -97,8 +97,6 @@ body:  {
 <BR>
 
 ## 상세 점수 팝업(실시간)
-
-### 클라이언트
 
 ### 클라이언트
 > ✔ GET: /detale-score/{game_id}
