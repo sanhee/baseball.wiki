@@ -110,7 +110,7 @@ body:  {
 
 ```json=
 
-[
+"detale-score":[
   {
     Name: Twins,
     ScorePerRound: [1,1,0,1,1,2,1,0,0,0,0,0];
@@ -121,7 +121,6 @@ body:  {
     Name: CodeSquad,
     ScorePerRound: [1,1,0,1,1,2,1,0,0,0,0,0];
   },
-  
 ]
 
 
@@ -140,7 +139,7 @@ body:  {
 
 ```json=
 
-[
+"player-list":[
   "home": {
     Name: Twins,
     Players:[
@@ -164,6 +163,5 @@ body:  {
         },
         ...
     ]
-  },
-  
+  }, 
 ]
