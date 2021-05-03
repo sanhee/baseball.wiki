@@ -109,14 +109,14 @@ body:  {
 
 "detale-score":[
   {
-    Name: Twins,
-    ScorePerRound: [1,1,0,1,1,2,1,0,0,0,0,0];
+    "Name": "Twins",
+    "ScorePerRound": [1,1,0,1,1,2,1,0,0,0,0,0];
     
     ]
   },
   {
-    Name: CodeSquad,
-    ScorePerRound: [1,1,0,1,1,2,1,0,0,0,0,0];
+    "Name": "CodeSquad",
+    "ScorePerRound": [1,1,0,1,1,2,1,0,0,0,0,0];
   },
 ]
 ```
@@ -133,25 +133,25 @@ body:  {
 
 "player-list":[
   "home": {
-    Name: Twins,
-    Players:[
+    "Name": "Twins",
+    "Players":[
         {
-        Name:류현진,
-        타석:1,
-        안타:1,
-        아웃:1
+        "Name":"류현진",
+        "타석":1,
+        "안타":1,
+        "아웃":1
         },
         ...
     ]
   },
   "away": {
-    Name: CodeSquad,
-    Players:[
+    "Name": "CodeSquad",
+    "Players":[
         {
-        Name:김노을,
-        타석:1,
-        안타:1,
-        아웃:1
+        "Name":"김노을",
+        "타석":1,
+        "안타":1,
+        "아웃":1
         },
         ...
     ]
