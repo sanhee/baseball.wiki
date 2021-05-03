@@ -42,33 +42,34 @@ POST : { game1 : "Twins" }
 ### 서버 : 
 
 ```json
-[
-  {
-    Name: Twins,
-    selected: true,
-    player: [
-        {
-        Name:류현진,
-        isPicher:true,
-        },
-        ...
-    ]
-  },
-  {
-    Name: Codesquad,
-    selected: false,
-    player: [{
-        Name: 호눅스,
-        isPitcher:false,
-        },
-        ...
-    
-    ],
-  }
-]
-```
+{
+    "team_info": [
+     {
+        "teamName": "Twins",
+        "selected": true, // 플레이어가 선택 했는지?
+        "player": [
+            {
+            "Name":"류현진",
+            "isPicher":true,
+            },
+            ...외 9명
+        ]
+      },
 
-GET : Twins
+      {
+        "teamName": "Codesquad",
+        "selected": false,
+        "player": [
+            {
+            "Name": "호눅스",
+            "isPicher":false,
+            },
+            ...외 9명
+        ]
+      }
+    ]
+}
+```
 
 
 ## 게임 진행
