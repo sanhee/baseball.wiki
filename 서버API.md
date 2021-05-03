@@ -96,20 +96,17 @@ body:  {
  DB 저장
  -- 라운드마다 팀별 점수 저장
 
+<BR>
 
 ## 상세 점수 팝업
 
 ### 클라이언트
 
-
-/game?game=1&score="detail"
-or 
-
-POST : { game1 : "Twins" }
+### 클라이언트
+> ✔ GET: /detale-score/{game_id}
 
 
 ### 서버
-
 
 ```json=
 
@@ -132,10 +129,11 @@ POST : { game1 : "Twins" }
 ```
 
 
-
-## 선수 명단 팝업(실시간) -  실시간
+## 선수 명단 팝업(실시간) 
  - GET -> 선수 리스트 전달
 
+### 클라이언트
+> ✔ GET: /player-list/{game_id}
 
 ### 서버
 
@@ -143,9 +141,9 @@ POST : { game1 : "Twins" }
 ```json=
 
 [
-  {
+  "home": {
     Name: Twins,
-    Player:[
+    Players:[
         {
         Name:류현진,
         타석:1,
@@ -155,9 +153,9 @@ POST : { game1 : "Twins" }
         ...
     ]
   },
-  {
+  "away": {
     Name: CodeSquad,
-    Player:[
+    Players:[
         {
         Name:김노을,
         타석:1,
