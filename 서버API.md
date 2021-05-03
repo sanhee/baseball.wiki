@@ -31,15 +31,13 @@
 
 ## 팀 선택
 
-### 클라이언트 : 
+> ✔POST : /selectTeam  
 
-/game?game=1&team="Twins" 
-
-or 
-
-POST : { game1 : "Twins" }
-
-### 서버 : 
+``` 
+body: { 
+   team = "Twins" 
+}
+```
 
 ```json
 {
