@@ -64,7 +64,7 @@ body: {
         "player": [
             {
             "Name": "호눅스",
-            "isPicher":false,
+            "isPicher":false,  // 투수는 1명이고, 결정 기준은 랜덤
             },
             ...외 9명
         ]
@@ -81,14 +81,17 @@ body: {
 
 ```json
 body:  {
-    "Round": 2 // 일단 넣긴 하지만, 추후 불필요하다고 판단되면 뺄 가능성 있음
-    "team": "Captain",
+    "Round": 2 // 상세점수에서 라운드로 점수 구분하기 위해 필요함.
+    "team": "Captain", 
     "team_score": 5,
-    "name": "김광진",
-    "안타": false, // true면 아웃
+    "name": "김광진"
+    "hit": false, // true면 아웃
     //"타석" : 타석은 자동으로 +1 해주면 되므로 굳이 전달해줄 필요가 없다.
 }
 ```
+
+### - 공격일때? PITCH X
+#### timer 맞춰서 POST
 
 ### 서버:
 
@@ -109,14 +112,13 @@ body:  {
 
 "detale-score":[
   {
-    "Name": "Twins",
-    "ScorePerRound": [1,1,0,1,1,2,1,0,0,0,0,0];
-    
+    "name": "Twins",
+    "scores": [1,1,0,1,1,2,1,-1,-1,-1,-1,-1]; // 점수가 없는건 -1로 설정
     ]
   },
   {
     "Name": "CodeSquad",
-    "ScorePerRound": [1,1,0,1,1,2,1,0,0,0,0,0];
+    "scores": [1,1,0,1,1,2,1,-1,-1,-1,-1,-1]; // 점수가 없는건 -1로 설정
   },
 ]
 ```
@@ -136,7 +138,8 @@ body:  {
     "Name": "Twins",
     "Players":[
         {
-        "Name":"류현진",
+        "id":1 // 플레이어 구분용
+        "name":"류현진",
         "타석":1,
         "안타":1,
         "아웃":1
@@ -148,6 +151,7 @@ body:  {
     "Name": "CodeSquad",
     "Players":[
         {
+        "name":1 // 플레이어 구분용
         "Name":"김노을",
         "타석":1,
         "안타":1,
