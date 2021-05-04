@@ -47,6 +47,7 @@ body: {
      {
         "teamName": "Twins",
         "selected": true, // 플레이어가 선택 했는지?
+        "isHome" : true,
         "player": [
             {
             "Name": "류현진",
@@ -59,6 +60,7 @@ body: {
       {
         "teamName": "Codesquad",
         "selected": false,
+        "isHome" : false,
         "player": [
             {
             "Name": "호눅스",
