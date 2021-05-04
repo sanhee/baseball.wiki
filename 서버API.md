@@ -85,8 +85,7 @@ body:  {
     "team": "Captain",
     "team_score": 5,
     "name": "김광진",
-    "안타": false,
-    "아웃": true
+    "안타": false, // true면 아웃
     //"타석" : 타석은 자동으로 +1 해주면 되므로 굳이 전달해줄 필요가 없다.
 }
 ```
