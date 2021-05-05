@@ -1,1 +1,2 @@
-![erd](https://user-images.githubusercontent.com/73760074/117104233-bd820500-adb6-11eb-984d-418db92736cb.png)
+![erd](https://github.com/sanhee/baseball/blob/dev/BE/be/docs/ERD/ERD.png?raw=true)
+
