@@ -1,6 +1,6 @@
 > 현재 플레이하고 있는 타자, 투수는 프론트쪽에서?
 
-## 팀 리스트 (📣💥 2021-05-10 구현하면서, selected가 2개로 분리됨.)
+## 팀 리스트 (📣💥 2021-05-11 구현완료)
 ### 클라이언트
 > ✔ GET /game_list
 
@@ -10,24 +10,21 @@
 [
     {
     "game_id": 1,
+    "in_Progress": true,
     "home": "Backend1",
-    "home_selected": true,
     "away": "Backend2",
-    "away_selected": false
     },
     {
     "game_id": 2,
+    "in_Progress": true,
     "home": "Frontend1",
-    "home_selected": false,
     "away": "Frontend2",
-    "away_selected": false
     },
     {
     "game_id": 3,
+    "in_Progress": true,
     "home": "BE+FE",
-    "home_selected": false,
     "away": "IOS1",
-    "away_selected": false
     }
 ]
 
