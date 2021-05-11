@@ -1,4 +1,11 @@
-> 현재 플레이하고 있는 타자, 투수는 프론트쪽에서?
+
+
+# https://documenter.getpostman.com/view/14857650/TzRSho8L
+
+
+<br>
+<br>
+
 
 ## 팀 리스트 (📣💥 2021-05-11 구현완료)
 ### 클라이언트
