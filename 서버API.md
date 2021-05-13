@@ -1,4 +1,5 @@
 
+# 서버 도메인: baseball.san.r-e.kr
 
 # https://documenter.getpostman.com/view/14857650/TzRSho8L
 
